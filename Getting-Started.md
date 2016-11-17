@@ -42,3 +42,5 @@
 
 ## In terminal run `bcore-setup`
 - This is going to grab your local version of the starter theme, child theme and plugins and copy them over to the new project. 
+
+## Update style.css theme name and devURL in gulpfile.js
