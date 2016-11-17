@@ -1,0 +1,1 @@
+- [Google Maps Shortcode](https://gist.github.com/maxlutzfl/a214618f119f836c2094f833f1dd29b9)
