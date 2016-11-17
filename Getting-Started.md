@@ -19,3 +19,26 @@
 - Change the name of the child theme directory
 - In the child theme, change the name of the theme in style.css and change the devUrl variable in gulpfile.js to the MAMP server name. 
 - Open terminal to the child theme directory and run `gulp` to start BrowserSync. 
+
+# Starting a new project... the quick way
+
+## Terminal commands
+- You will find 2 functions in the `.bashrc` file in this repo's root directory. Copy those over to your local `.bashrc` file. 
+- Make sure you update the variables to work for your computer.
+- Skip this step if you already have them.
+
+## Clone this repo 
+- Make sure your local version of this repo is up to date.
+
+## Connect to BigMomma
+- So the commands can have access to the CustomSiteRepos directory
+
+## In terminal run `bcore-new-project`
+- Type in the directory name like `ClientName`
+- This is going to automatically generate a repo in CustomSiteRepos and clone it down to your local repos directory. Then it downloads the latest version of WordPress and will ask you to type in the name for the database.
+
+## MAMP
+- You will need to manually create the server in MAMP and connect it to the new project's local directory.
+
+## In terminal run `bcore-setup`
+- This is going to grab your local version of the starter theme, child theme and plugins and copy them over to the new project. 
