@@ -44,4 +44,4 @@
 - This is going to grab your local version of the starter theme, child theme and plugins and copy them over to the new project. 
 
 ## Almost done
-- Update the style.css theme name and devUrl in gulpfile.js
+- Rename the childtheme directory, update the style.css theme name and devUrl in gulpfile.js
