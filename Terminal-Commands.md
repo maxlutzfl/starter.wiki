@@ -1,1 +1,1 @@
-In the root directory you will find a `.bashrc` file containing 2 functions. Copy those over to you local `.bashrc` file in `Users/{your_username}/.bashrc`. That's it. 
+In the root directory you will find a `.bashrc` file containing 2 functions. Copy those over to you local `.bashrc` file in `Users/{your_username}/.bashrc`. Make sure you update the variables to work for your computer. That's it. 
