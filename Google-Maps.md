@@ -4,6 +4,7 @@ https://www.google.com/maps/dir//[address_goes_here]
 ```
 
 # Get static map image URL
+```
 $map_data = get_post_meta($post->ID, 'map', true);
 $google_maps = 'https://maps.googleapis.com/maps/api/staticmap';
 $map_args = array(
@@ -14,3 +15,4 @@ $map_args = array(
 	'markers' => 'color:red|' . $map_data['lat'] . ',' . $map_data['lng'],
 	'key' => get_google_maps_api_key(), 
 );
+```
